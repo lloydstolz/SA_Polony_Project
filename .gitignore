@@ -1,0 +1,10 @@
+*.fna
+*.fastq.gz
+qc_reads/
+raw_reads/
+ref_db.*
+blast_results/
+assembly/
+amr_results/
+toxin_results/
+reports/
